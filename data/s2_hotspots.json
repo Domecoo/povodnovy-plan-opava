@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"cid":1,"budov":114,"nazev":"Karlovecká, U Dráhy","cil":"EM8","cas_min":8.4,"dlzka_m":2878.0},"geometry":{"type":"Point","coordinates":[17.880051,49.957062]}},
+{"type":"Feature","properties":{"cid":2,"budov":18,"nazev":"Karlovecká","cil":"EM8","cas_min":9.5,"dlzka_m":2996.0},"geometry":{"type":"Point","coordinates":[17.884027,49.959192]}},
+{"type":"Feature","properties":{"cid":3,"budov":18,"nazev":"Luční, Na Pastrníku","cil":"EM4","cas_min":2.6,"dlzka_m":525.0},"geometry":{"type":"Point","coordinates":[17.939832,49.934804]}},
+{"type":"Feature","properties":{"cid":4,"budov":8,"nazev":"Ostravská, U Černého mlýna","cil":"EM5","cas_min":4.6,"dlzka_m":1821.0},"geometry":{"type":"Point","coordinates":[17.953486,49.922524]}}
+]
+}

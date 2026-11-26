@@ -1,0 +1,89 @@
+{
+ "2": {
+  "h": 2,
+  "area_km2": 4.68,
+  "buildings": 182,
+  "buildings_deep": 28,
+  "roads_km": 5.0,
+  "bridges": 13,
+  "bridges_bad": 1,
+  "hotspots": 4,
+  "bridge_notes": [
+   {
+    "most": "most bez názvu",
+    "obchadzka": "O1"
+   }
+  ],
+  "detours": 1
+ },
+ "3": {
+  "h": 3,
+  "area_km2": 10.23,
+  "buildings": 786,
+  "buildings_deep": 240,
+  "roads_km": 19.9,
+  "bridges": 13,
+  "bridges_bad": 4,
+  "hotspots": 9,
+  "bridge_notes": [
+   {
+    "most": "Pekařská",
+    "obchadzka": "O1"
+   },
+   {
+    "most": "cesta 11",
+    "obchadzka": null
+   },
+   {
+    "most": "most bez názvu",
+    "obchadzka": "O2"
+   },
+   {
+    "most": "cesta 57",
+    "obchadzka": "O3"
+   }
+  ],
+  "detours": 3
+ },
+ "4": {
+  "h": 4,
+  "area_km2": 15.89,
+  "buildings": 3201,
+  "buildings_deep": 1395,
+  "roads_km": 66.9,
+  "bridges": 13,
+  "bridges_bad": 7,
+  "hotspots": 11,
+  "bridge_notes": [
+   {
+    "most": "Pekařská",
+    "obchadzka": null
+   },
+   {
+    "most": "U Dráhy",
+    "obchadzka": null
+   },
+   {
+    "most": "Hlavní",
+    "obchadzka": null
+   },
+   {
+    "most": "cesta 11",
+    "obchadzka": null
+   },
+   {
+    "most": "most bez názvu",
+    "obchadzka": "O1"
+   },
+   {
+    "most": "cesta 57",
+    "obchadzka": "O2"
+   },
+   {
+    "most": "Ratibořská",
+    "obchadzka": null
+   }
+  ],
+  "detours": 2
+ }
+}

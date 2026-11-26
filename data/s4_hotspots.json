@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"cid":1,"budov":28,"nazev":"Jantarová, Novosvětská","cil":"EM2","cas_min":8.8,"dlzka_m":6332.0},"geometry":{"type":"Point","coordinates":[17.864484,49.973143]}},
+{"type":"Feature","properties":{"cid":2,"budov":20,"nazev":"Vávrovická","cil":"EM2","cas_min":14.5,"dlzka_m":5579.0},"geometry":{"type":"Point","coordinates":[17.866249,49.96563]}},
+{"type":"Feature","properties":{"cid":3,"budov":358,"nazev":"Vodárenská, Karlovecká","cil":"EM2","cas_min":14.3,"dlzka_m":3289.0},"geometry":{"type":"Point","coordinates":[17.877956,49.958698]}},
+{"type":"Feature","properties":{"cid":4,"budov":2095,"nazev":"Ratibořská, Černá","cil":"EM4","cas_min":13.0,"dlzka_m":3325.0},"geometry":{"type":"Point","coordinates":[17.90952,49.943067]}},
+{"type":"Feature","properties":{"cid":5,"budov":12,"nazev":"Na Prachovníku","cil":"EM3","cas_min":7.2,"dlzka_m":3715.0},"geometry":{"type":"Point","coordinates":[17.91886,49.907668]}},
+{"type":"Feature","properties":{"cid":6,"budov":48,"nazev":"Joži Davida, Procházkova","cil":"EM3","cas_min":5.1,"dlzka_m":3030.0},"geometry":{"type":"Point","coordinates":[17.92047,49.915299]}},
+{"type":"Feature","properties":{"cid":7,"budov":9,"nazev":"Hlavní","cil":"EM3","cas_min":5.5,"dlzka_m":2766.0},"geometry":{"type":"Point","coordinates":[17.928838,49.920439]}},
+{"type":"Feature","properties":{"cid":8,"budov":27,"nazev":"Hlavní","cil":"bez trasy","cas_min":null,"dlzka_m":null},"geometry":{"type":"Point","coordinates":[17.933777,49.920711]}},
+{"type":"Feature","properties":{"cid":9,"budov":61,"nazev":"Na Pastrníku, Luční","cil":"EM4","cas_min":5.4,"dlzka_m":893.0},"geometry":{"type":"Point","coordinates":[17.939871,49.935797]}},
+{"type":"Feature","properties":{"cid":10,"budov":247,"nazev":"Ostravská, Potoční","cil":"bez trasy","cas_min":null,"dlzka_m":null},"geometry":{"type":"Point","coordinates":[17.95917,49.919454]}},
+{"type":"Feature","properties":{"cid":11,"budov":246,"nazev":"Mírová, Bezručova","cil":"EM4","cas_min":7.9,"dlzka_m":3205.0},"geometry":{"type":"Point","coordinates":[17.976826,49.929805]}}
+]
+}

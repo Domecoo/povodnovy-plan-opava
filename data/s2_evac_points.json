@@ -1,0 +1,14 @@
+{
+"type": "FeatureCollection",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"kod":"EM1","nazev":"Slezské gymnázium / Mendelovo gymnázium","vzdial_m":233.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.910936,49.936752]}},
+{"type":"Feature","properties":{"kod":"EM2","nazev":"Obchodní akademie a SOŠ logistická","vzdial_m":956.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.892046,49.940185]}},
+{"type":"Feature","properties":{"kod":"EM3","nazev":"ZŠ Boženy Němcové","vzdial_m":929.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.90525,49.931635]}},
+{"type":"Feature","properties":{"kod":"EM4","nazev":"ZŠ Malé Hoštice","vzdial_m":302.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.945499,49.936126]}},
+{"type":"Feature","properties":{"kod":"EM5","nazev":"ZŠ a MŠ Opava-Komárov","vzdial_m":474.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.967563,49.914987]}},
+{"type":"Feature","properties":{"kod":"EM6","nazev":"Vávrovice – policejní stanice","vzdial_m":259.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.860979,49.970126]}},
+{"type":"Feature","properties":{"kod":"EM7","nazev":"Slezská univerzita – FPF (Masarykova)","vzdial_m":801.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.897556,49.936916]}},
+{"type":"Feature","properties":{"kod":"EM8","nazev":"ZŠ Vrchní","vzdial_m":578.0,"stav":"použiteľné"},"geometry":{"type":"Point","coordinates":[17.91338,49.946437]}}
+]
+}

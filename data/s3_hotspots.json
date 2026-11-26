@@ -1,0 +1,15 @@
+{
+"type": "FeatureCollection",
+"xy_coordinate_resolution": 1e-06,
+"features": [
+{"type":"Feature","properties":{"cid":1,"budov":11,"nazev":"Jantarová, Obecní","cil":"EM6","cas_min":3.6,"dlzka_m":1929.0},"geometry":{"type":"Point","coordinates":[17.864589,49.972579]}},
+{"type":"Feature","properties":{"cid":2,"budov":306,"nazev":"Vodárenská, Karlovecká","cil":"EM6","cas_min":10.4,"dlzka_m":3445.0},"geometry":{"type":"Point","coordinates":[17.878201,49.958432]}},
+{"type":"Feature","properties":{"cid":3,"budov":121,"nazev":"Holasická, Zelná","cil":"EM8","cas_min":4.4,"dlzka_m":1472.0},"geometry":{"type":"Point","coordinates":[17.922001,49.938866]}},
+{"type":"Feature","properties":{"cid":4,"budov":8,"nazev":"Hlavní","cil":"EM3","cas_min":5.5,"dlzka_m":2772.0},"geometry":{"type":"Point","coordinates":[17.928862,49.920303]}},
+{"type":"Feature","properties":{"cid":5,"budov":16,"nazev":"Hlavní","cil":"EM3","cas_min":7.5,"dlzka_m":3189.0},"geometry":{"type":"Point","coordinates":[17.934564,49.920472]}},
+{"type":"Feature","properties":{"cid":6,"budov":52,"nazev":"Na Pastrníku, Luční","cil":"EM4","cas_min":4.7,"dlzka_m":867.0},"geometry":{"type":"Point","coordinates":[17.939337,49.935661]}},
+{"type":"Feature","properties":{"cid":7,"budov":55,"nazev":"Ostravská, U Černého mlýna","cil":"EM5","cas_min":3.3,"dlzka_m":1569.0},"geometry":{"type":"Point","coordinates":[17.949884,49.922609]}},
+{"type":"Feature","properties":{"cid":8,"budov":10,"nazev":"Ostravská, Potoční","cil":"EM5","cas_min":1.1,"dlzka_m":791.0},"geometry":{"type":"Point","coordinates":[17.959412,49.919344]}},
+{"type":"Feature","properties":{"cid":9,"budov":136,"nazev":"Mírová, Bezručova","cil":"EM4","cas_min":6.3,"dlzka_m":3320.0},"geometry":{"type":"Point","coordinates":[17.977046,49.92875]}}
+]
+}
