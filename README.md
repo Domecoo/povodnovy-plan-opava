@@ -20,7 +20,7 @@ Odkaz na konkrétny scenár: pridajte na koniec adresy `#h2`, `#h3` alebo `#h4`.
 ## Podkladové mapy
 
 - Na GitHub Pages sa automaticky zapne **Esri Light Gray Canvas** (online dlaždice). V paneli sa dá prepnúť na
-  CARTO Positron, zosivené OpenStreetMap, pribalenú sivú mapu alebo tieňovaný reliéf DMR 4G.
+  zosivené OpenStreetMap alebo pribalenú sivú mapu; navrch sa dá zapnúť jemné tieňovanie reliéfu DMR 4G.
 - **Mapy.cz**: vyžadujú vlastný bezplatný API kľúč z https://developer.mapy.com. Kľúč vložte v `index.html`
   do riadku `const MAPYCZ_API_KEY = "";` (medzi úvodzovky) a v ponuke pribudne možnosť „Mapy.cz“.
   Pri zverejnení podmienky Mapy.cz vyžadujú aj ich logo na mape.
@@ -29,4 +29,4 @@ Odkaz na konkrétny scenár: pridajte na koniec adresy `#h2`, `#h3` alebo `#h4`.
 ## Zdroje dát
 
 ČÚZK – DMR 4G; VÚV TGM – záplavové územia Q20, Q100 a aktívna zóna (DIBAVOD/ISVS);
-© prispievatelia OpenStreetMap (ODbL); online podklady © Esri, © CARTO.
+© prispievatelia OpenStreetMap (ODbL); online podklady © Esri, © OpenStreetMap.

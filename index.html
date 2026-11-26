@@ -416,7 +416,6 @@ details ul { padding-left: 18px; }
   const esriBase = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", { pane: "basemap", maxNativeZoom: 16, maxZoom: 19, attribution: "Esri, HERE, Garmin, © OpenStreetMap" });
   const esri = L.layerGroup([esriBase, L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { pane: "basemap", maxNativeZoom: 16, maxZoom: 19 })]);
   const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { pane: "basemap", maxZoom: 19, attribution: "© prispievatelia OpenStreetMap", className: "osm-grey" });
-  const carto = L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", { pane: "basemap", subdomains: "abcd", maxZoom: 20, attribution: "© OpenStreetMap, © CARTO" });
   // Mapy.cz needs your own free API key from https://developer.mapy.com – paste it here and the "Mapy.cz" option appears.
   const MAPYCZ_API_KEY = "";
   const mapycz = MAPYCZ_API_KEY ? L.tileLayer("https://api.mapy.cz/v1/maptiles/basic/256/{z}/{x}/{y}?apikey=" + MAPYCZ_API_KEY,
@@ -424,10 +423,8 @@ details ul { padding-left: 18px; }
   const BASEMAPS = [
     { k: "grey", t: "Sivá mapa (OpenStreetMap)", s: "pribalená k aplikácii, funguje vždy", layer: grey },
     { k: "esri", t: "Esri Light Gray Canvas", s: "online dlaždice", layer: esri },
-    { k: "carto", t: "CARTO Positron", s: "online dlaždice", layer: carto },
     ...(mapycz ? [{ k: "mapycz", t: "Mapy.cz – základná", s: "online dlaždice", layer: mapycz }] : []),
-    { k: "osm", t: "OpenStreetMap – zosivená", s: "online dlaždice", layer: osm },
-    { k: "relief", t: "Tieňovaný reliéf DMR 4G", s: "výškový model ČÚZK", layer: relief }];
+    { k: "osm", t: "OpenStreetMap – zosivená", s: "online dlaždice", layer: osm }];
   let bmKey = "grey", bmChosen = false;
   try { const s = localStorage.getItem("opava-bm"); if (BASEMAPS.some(b => b.k === s)) { bmKey = s; bmChosen = true; } } catch (e) {}
   $("bmList").innerHTML = BASEMAPS.map(b => `<label class="bmrow" for="bm-${b.k}"><input type="radio" name="bm" id="bm-${b.k}" value="${b.k}" ${b.k === bmKey ? "checked" : ""}><span>${b.t} <small>· ${b.s}</small></span></label>`).join("");
@@ -440,7 +437,7 @@ details ul { padding-left: 18px; }
     probe.src = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/14/5557/9006";
   }
   // live tiles that cannot load here: explain and fall back to the bundled grey map
-  [[esriBase, "esri"], [carto, "carto"], [osm, "osm"], ...(mapycz ? [[mapycz, "mapycz"]] : [])].forEach(([tl, key]) => {
+  [[esriBase, "esri"], [osm, "osm"], ...(mapycz ? [[mapycz, "mapycz"]] : [])].forEach(([tl, key]) => {
     let bad = 0, good = 0;
     tl.on("tileload", () => { good++; });
     tl.on("tileerror", () => {
